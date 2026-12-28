@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DriveSim</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/src/ui/style.css" />
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="stats"></div>
+  <div id="help">
+    <b>W/S</b> or <b>↑/↓</b> gas, brake/reverse &nbsp; <b>A/D</b> or <b>←/→</b> steer &nbsp; <b>Space</b> handbrake &nbsp;
+    <b>C</b> switch view &nbsp; <b>Q/E</b> look left/right &nbsp; <b>B</b> look back &nbsp; <b>Drag</b> look around &nbsp;
+    <b>R</b> back to road &nbsp; <b>1–6</b> jump to a place &nbsp; <b>T</b> settings &nbsp; <b>H</b> hide help
+  </div>
+  <div id="hud">
+    <div id="lamps"><span data-lamp="abs">ABS</span><span data-lamp="tc">TC</span><span data-lamp="esc">ESC</span></div>
+    <div id="speed"><b>0</b><small>mph</small></div>
+    <div id="gear">1</div>
+    <div id="rpm"><i></i></div>
+  </div>
+  <div id="credit"></div>
+  <div id="message">Loading…</div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

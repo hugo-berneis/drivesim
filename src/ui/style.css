@@ -1,0 +1,19 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #9fb4c4; font: 13px/1.4 ui-sans-serif, system-ui, sans-serif; color: #fff; }
+#view { cursor: grab; display: block; width: 100vw; height: 100vh; }
+#stats, #help, #hud, #message { position: fixed; background: #10151acc; border-radius: 8px; pointer-events: none; }
+#stats { top: 12px; left: 12px; padding: 8px 10px; font: 12px/1.5 ui-monospace, monospace; white-space: pre; }
+#help { left: 12px; bottom: 16px; padding: 6px 12px; max-width: min(620px, calc(100vw - 280px)); }
+#hud { right: 16px; bottom: 22px; width: 190px; padding: 12px 16px; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 4px 12px; }
+#lamps { grid-column: 1 / -1; display: flex; gap: 10px; font-size: 11px; font-weight: 700; }
+#lamps span { opacity: .25; }
+#lamps span.on { opacity: 1; color: #ffb52e; }
+#speed b { font-size: 46px; line-height: 1; font-variant-numeric: tabular-nums; }
+#speed small { margin-left: 6px; opacity: .8; }
+#gear { font-size: 28px; font-weight: 700; }
+#rpm { grid-column: 1 / -1; height: 6px; background: #fff3; border-radius: 3px; overflow: hidden; }
+#rpm i { display: block; height: 100%; width: 100%; background: #fff; transform-origin: left; transform: scaleX(0); }
+#rpm i.high { background: #ff5a45; }
+#message { top: 50%; left: 50%; transform: translate(-50%, -50%); padding: 14px 20px; font-size: 16px; max-width: 80vw; }
+#credit { position: fixed; right: 16px; bottom: 2px; font-size: 10px; opacity: .85; text-shadow: 0 0 3px #000; pointer-events: none; }
+[hidden] { display: none !important; }
+@media (max-width: 1000px) { #help { bottom: auto; top: 100px; left: 12px; transform: none; white-space: normal; max-width: 260px; } }
